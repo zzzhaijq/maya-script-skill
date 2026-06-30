@@ -1,0 +1,7 @@
+interface:
+  display_name: "Maya Script Generator"
+  short_description: "Generate safer Maya scripts and tools."
+  default_prompt: "Use $maya-script-generator to generate a Maya Python tool from this artist request."
+
+policy:
+  allow_implicit_invocation: true

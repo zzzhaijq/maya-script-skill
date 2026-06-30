@@ -1,0 +1,27 @@
+{
+  "name": "Generated Maya Tool",
+  "category": "pipeline",
+  "version": "1.0.0",
+  "maya_min": "2020",
+  "maya_max": "2026",
+  "python": "2.7/3.x compatible",
+  "entry_point": "run",
+  "ui_type": "command",
+  "risk": "low",
+  "requires_selection": true,
+  "description": "Short artist-facing description.",
+  "files": [
+    {
+      "path": "generated_tool.py",
+      "role": "entry"
+    }
+  ],
+  "safety": {
+    "affects_scene": true,
+    "affects_files": false,
+    "loads_plugins": false,
+    "uses_script_jobs": false,
+    "supports_dry_run": true,
+    "rollback": "Undo once in Maya."
+  }
+}
